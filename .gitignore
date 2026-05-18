@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+worker/.venv/
+processed/*.csv
+processed/*.tmp
+*.log
